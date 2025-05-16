@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+.input {
+    width: 370px;
+    height: 55px;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid;
+    border-radius: 4px;
+}
+
+.mb-15-edit {
+    margin-bottom: 15px;
+}
+
+.mb-30-edit {
+    margin-bottom: 30px;
+}
+
+.button {
+    font-size: 18px;
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: 1px solid black;
+}

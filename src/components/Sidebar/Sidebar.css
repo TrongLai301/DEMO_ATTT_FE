@@ -1,0 +1,25 @@
+.image {
+    width: 94px;
+    height: 62px;
+}
+
+.search {
+    border-radius: 25px;
+    width: 15%;
+}
+
+.input-search {
+    outline: none;
+    border: 1px solid gray;
+    border-radius: 25px;
+}
+
+.icon {
+    width: 26px !important;
+    height: 26px !important;
+}
+
+.hr {
+    border-color: black;
+    border: 1px solid;
+}
